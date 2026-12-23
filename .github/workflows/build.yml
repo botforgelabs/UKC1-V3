@@ -24,6 +24,7 @@ jobs:
           <key>UIDeviceFamily</key><array><integer>1</integer></array>
           <key>UILaunchScreen</key><dict/>
           <key>NSBluetoothAlwaysUsageDescription</key><string>Connects to your bike screen.</string>
+          <key>NSLocationWhenInUseUsageDescription</key><string>Shows your speed and street on the bike screen.</string>
           </dict></plist>
           EOF
           zip -r BikeDash.ipa Payload
